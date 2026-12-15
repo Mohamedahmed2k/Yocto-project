@@ -1,0 +1,10 @@
+[Unit]
+Description=Custom Firewall IDS
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/firewallip/firewallip
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,6 @@
+{
+    "interface": "enp8s0",
+    "ignore_ips": ["192.168.1.1", "10.0.0.1"],
+    "report_file": "realtime_ids_report.json"
+  }
+  

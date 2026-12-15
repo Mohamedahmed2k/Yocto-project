@@ -1,0 +1,11 @@
+[Unit]
+Description=Dynamic SMACK ACL Manager
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/smack_manager/smack_manager
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+

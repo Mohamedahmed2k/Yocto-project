@@ -1,0 +1,17 @@
+[Unit]
+Description=AWS IoT Cloud MQTT Clients for Car System
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/cloudiot/BoatLoader/BL_Publish &
+ExecStart=/usr/bin/cloudiot/LSM/LSM_Publish &
+ExecStart=/usr/bin/cloudiot/Network/Network_publish &
+ExecStart=/usr/bin/cloudiot/OBD/OBD_Publish &
+ExecStart=/usr/bin/cloudiot/SomeIP_1/SIPOne_Publish &
+ExecStart=/usr/bin/cloudiot/SomeIP_2/SIPTwo_Publish
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

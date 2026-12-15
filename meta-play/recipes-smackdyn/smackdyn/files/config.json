@@ -1,0 +1,16 @@
+{
+  "report_interval_sec": 10,
+  "rules": [
+    {
+      "subject": "AppA",
+      "object": "AppB",
+      "access": "rwx"
+    },
+    {
+      "subject": "AppC",
+      "object": "AppD",
+      "access": "r--"
+    }
+  ]
+}
+

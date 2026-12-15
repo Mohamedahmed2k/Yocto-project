@@ -1,0 +1,13 @@
+[Unit]
+Description=Real-Time SOME/IP IDS using LSTM
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/bin/lstmids/ids.py
+Restart=on-failure
+WorkingDirectory=/usr/bin/lstmids
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

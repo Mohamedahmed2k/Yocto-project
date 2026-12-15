@@ -1,0 +1,10 @@
+[Unit]
+Description=vsomeip daemon
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/vsomeipd
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+{
+    "rules": [
+        {
+            "access": "rwx",
+            "object": "AppB",
+            "status": "missing",
+            "subject": "AppA"
+        },
+        {
+            "access": "r--",
+            "object": "AppD",
+            "status": "missing",
+            "subject": "AppC"
+        }
+    ]
+}
